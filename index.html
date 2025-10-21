@@ -1,0 +1,87 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#7a1f29"/>
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" href="icons/icon-192.png"/>
+  <title>UMS</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo">K</span> KampusCare</a>
+      <div class="links">
+        <a class="active" href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="discussion.html">Diskusi</a>
+        <a href="profile.html">Profil</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container inner">
+      <div>
+        <h1>Selamat datang di KampusCare</h1>
+        <p>Wujudkan pembelajaran digital interaktif untuk mahasiswa Keperawatan.</p>
+        <div style="display:flex;gap:10px">
+          <a class="btn primary" href="dashboard.html">Buka Dashboard</a>
+          <a class="btn ghost" href="discussion.html">Lihat Diskusi</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="announcement">
+          <div class="icon">🔔</div>
+          <div>
+            <strong>Pengumuman minggu ini</strong>
+            <p style="margin:.25rem 0 0;color:#334155">Kuliah Manajemen Kesehatan Masyarakat dimulai pukul 09.00 WIB (Rabu, ruang Zoom).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="section-title">
+      <h2>Kursus unggulan</h2>
+      <a href="dashboard.html">Lihat semua →</a>
+    </div>
+    <div class="grid k-cards">
+      <a class="card course" href="dashboard.html">
+        <div class="thumb">Kesehatan Masyarakat</div>
+        <div>
+          <strong>Kesehatan Masyarakat</strong>
+          <div class="muted">4 modul</div>
+        </div>
+      </a>
+      <a class="card course" href="dashboard.html">
+        <div class="thumb">Tata Kelola RS</div>
+        <div>
+          <strong>Tata Kelola Rumah Sakit</strong>
+          <div class="muted">3 modul</div>
+        </div>
+      </a>
+      <a class="card course" href="dashboard.html">
+        <div class="thumb">Manajemen Nakes</div>
+        <div>
+          <strong>Manajemen Tenaga Kesehatan</strong>
+          <div class="muted">5 modul</div>
+        </div>
+      </a>
+    </div>
+
+    <div class="section-title">
+      <h2>Pengumuman</h2>
+      <a href="dashboard.html#ann">Semua pengumuman →</a>
+    </div>
+    <div id="announcements" class="grid"></div>
+  </main>
+
+  <footer class="footer container">© 2025 KampusCare. PWA-ready.</footer>
+</body>
+</html>

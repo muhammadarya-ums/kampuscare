@@ -1,0 +1,52 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="theme-color" content="#7a1f29"/>
+  <link rel="manifest" href="manifest.webmanifest"/>
+  <link rel="icon" href="icons/icon-192.png"/>
+  <title>Profil • KampusCare</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container inner">
+      <a class="brand" href="index.html"><span class="logo">K</span> KampusCare</a>
+      <div class="links">
+        <a href="index.html">Beranda</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="discussion.html">Diskusi</a>
+        <a class="active" href="profile.html">Profil</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="section-title"><h2>Profil</h2><a href="#" onclick="App.toggleRole();return false;">Ganti peran</a></div>
+    <div class="card">
+      <div style="display:flex;gap:16px;align-items:center">
+        <div style="width:64px;height:64px;border-radius:16px;background:#f1f5f9;display:grid;place-items:center;font-weight:700">MA</div>
+        <div>
+          <strong id="name">Muhammad Arya</strong>
+          <div id="role" class="muted">Mahasiswa</div>
+        </div>
+      </div>
+      <div style="margin-top:16px" class="grid">
+        <input class="input" placeholder="Nama"/>
+        <input class="input" placeholder="Email"/>
+      </div>
+    </div>
+    <div class="card" style="margin-top:12px">
+      <strong>Preferensi</strong>
+      <ul class="list">
+        <li>Warna brand: merah marun, biru muda, putih</li>
+        <li>Font: friendly</li>
+        <li>Mode: PWA aktif</li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>
